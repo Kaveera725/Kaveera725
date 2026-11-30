@@ -58,14 +58,6 @@ DevOps Engineer | Software Engineer | Cloud, AI & ML ☁️🤖
 <img src="https://img.shields.io/badge/Deep_Learning-412991?style=for-the-badge&logo=pytorch&logoColor=white" height="40" alt="Deep Learning"/>
 </p>
 
-**Areas of Interest:**
-- Machine Learning & Deep Learning
-- Convolutional Neural Networks (CNN)
-- Image Classification & Computer Vision
-- AI-powered Applications
-- Model Training, Evaluation & Deployment
-- ML Model Integration using FastAPI
-
 ### 🧰 DevOps & Cloud
 <p align="left">
 <img src="https://skillicons.dev/icons?i=linux,docker,git,github,githubactions,aws,gcp,terraform,kubernetes,jenkins,prometheus,grafana" height="40"/>
