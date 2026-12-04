@@ -51,10 +51,7 @@ DevOps Engineer | Software Engineer | Cloud, AI & ML ☁️🤖
 
 ### 🤖 AI & Machine Learning
 <p align="left">
-<img src="https://skillicons.dev/icons?i=tensorflow,opencv,python" height="40"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" height="40" alt="Scikit-learn"/>
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" height="40" alt="TensorFlow"/>
-<img src="https://img.shields.io/badge/Deep_Learning-412991?style=for-the-badge&logo=pytorch&logoColor=white" height="40" alt="Deep Learning"/>
+  <img src="https://skillicons.dev/icons?i=tensorflow,opencv,python,scikitlearn,pytorch" height="40"/>
 </p>
 
 ### 🧰 DevOps & Cloud
